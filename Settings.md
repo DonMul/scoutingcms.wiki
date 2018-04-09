@@ -29,3 +29,6 @@
     * `graphVersion`: Version of the graph API of Facebook (string)
     * `token`: Access token for your automated Facebook integration (string)
     * `page`: The name or page ID of the page which should be synced (string)
+* `exceptions`:
+    * `handler`: The handler which handles a throwable when it occurs. Currently only `mail` is supported (string)
+    * `address`: The e-mail address where the Exception email is send to when `handler=mail` (string)
